@@ -1,5 +1,5 @@
 <h1 align="center">👋 Muhammad Ijaz</h1>
-<h3 align="center">Next.js Developer | AI aentic workflow</h3>
+<h3 align="center">Next.js Developer | Agent-driven workflow</h3>
 
 
 <div style={{ textAlign: 'center' }}>
