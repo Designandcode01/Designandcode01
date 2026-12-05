@@ -1,5 +1,5 @@
-<h1 align="center">👋 Dr. Muhammad Ijaz</h1>
-<h3 align="center">Next.js Developer | Plastic Surgery Specialist</h3>
+<h1 align="center">👋 Muhammad Ijaz</h1>
+<h3 align="center">Next.js Developer | AI aentic workflow</h3>
 
 
 <div style={{ textAlign: 'center' }}>
@@ -12,13 +12,13 @@
 
 ---
 
-## 🏥 **Tech Enthusiast** | **Medical Professional**💻 
+## 🏥 **Tech Enthusiast** | **Next.js Developer**💻 
 
-Bridging the gap between **medical excellence** and **digital innovation** with over a decade of international experience.
+Building fast, scalable, and SEO-friendly web applications with Next.js.
 
 ### 💻 **Tech Journey**
-- 🚀 **3+ Years** as a hobbyist developer
-- ⚡ Currently: **Next.js Developer** (Remote, Part-time)
+- 🚀 **4+ Years** as a hobbyist developer
+- ⚡ **Next.js Developer** (Remote, Part-time)
 - 🎯 Building modern web applications with cutting-edge tech
 - 🤝 Running **Digital Services** alongside medical practice
 
@@ -74,7 +74,6 @@ Bridging the gap between **medical excellence** and **digital innovation** with 
 ## 🎯 **Current Focus**
 
 - 💻 Building robust full-stack applications with Next.js 16
-- 🏥 Growing my medical practice in Pakistan
 - 🌐 Expanding digital services and web solutions
 - 📚 Mastering advanced TypeScript patterns
 - 🔬 Exploring AI integration in healthcare
