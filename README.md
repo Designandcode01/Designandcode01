@@ -4,7 +4,7 @@
 
 <div style={{ textAlign: 'center' }}>
   <img 
-    src="https://readme-typing-svg.herokuapp.com/?lines=Next.js,+Typescript+;Tailwind+Drizzle+Neon PostgreSQL;Next.js+Developer&font=Fira%20Code&center=true&width=440&height=45&color=50C878&vCenter=true&size=22" 
+    src="https://readme-typing-svg.herokuapp.com/?lines=Hi,+I'm+a+Next.js+Developer;I+build+with+TypeScript+%26+Tailwind;Powered+by+Drizzle+%2B+Neon;Fast,+scalable,+SEO-ready&font=Fira%20Code&center=true&width=520&height=50&color=50C878&vCenter=true&size=22" 
     alt="Typing SVG" 
   />
 </div>
@@ -17,7 +17,6 @@
 Building fast, scalable, and SEO-friendly web applications with Next.js.
 
 ### 💻 **Tech Journey**
-- 🚀 **4+ Years** as a hobbyist developer
 - ⚡ **Next.js Developer** (Remote, Part-time)
 - 🎯 Building modern web applications with cutting-edge tech
 - 🤝 Running **Digital Services** alongside medical practice
