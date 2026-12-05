@@ -4,7 +4,7 @@
 
 <div style={{ textAlign: 'center' }}>
   <img 
-    src="https://readme-typing-svg.herokuapp.com/?lines=Hi,+I'm+a+Next.js+Developer;I+build+with+TypeScript+%26+Tailwind;Powered+by+Drizzle+%2B+Neon;Fast,+scalable,+SEO-ready&font=Fira%20Code&center=true&width=520&height=50&color=50C878&vCenter=true&size=22" 
+    src="https://readme-typing-svg.herokuapp.com/?lines=Hi,+I'm+a+Next.js+Developer;I+build+with+TypeScript+%26+Tailwind;Powered+by+Drizzle+%2B+PostgreSQL;Fast,+scalable,+SEO-ready&font=Fira%20Code&center=true&width=520&height=50&color=50C878&vCenter=true&size=22" 
     alt="Typing SVG" 
   />
 </div>
